@@ -1,4 +1,6 @@
+## 🌐 Live Website
 
+[Open Aurelia Loan Intelligence](https://bank-loa-prediction.streamlit.app/)
 # 🏦 Bank Loan Approval Prediction
 
 ## Project Overview
